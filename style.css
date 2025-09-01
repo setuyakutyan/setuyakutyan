@@ -1,0 +1,45 @@
+body {
+    font-family: 'Arial', sans-serif;
+    background: #fff0f5;
+    padding: 40px;
+    text-align: center;
+    background-image: url('your_bear_image.png');
+    background-repeat: no-repeat;
+    background-position: center bottom;
+    background-size: 120px;
+    color: #5a3e36;
+}
+h1 {
+    color: #e58ca3;
+    font-size: 2.6em;
+    margin-bottom: 20px;
+}
+.card {
+    background: #ffe4ec;
+    border-radius: 16px;
+    padding: 25px;
+    display: inline-block;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+}
+input {
+    width: 120px;
+    padding: 8px;
+    border-radius: 8px;
+    border: 1px solid #e58ca3;
+    background: #fff;
+}
+button {
+    margin-top: 12px;
+    padding: 10px 20px;
+    background-color: #ffb6c1;
+    color: #fff;
+    border: none;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 1em;
+}
+.message-area {
+    margin-top: 15px;
+    font-size: 1.2em;
+    color: #b95d76;
+}

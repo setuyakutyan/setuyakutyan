@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+    <meta charset="UTF-8">
+    <title>節約ちゃん🧸🌸</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <h1>節約ちゃん🧸🌸</h1>
+    <div class="card">
+        <p>📅 今日の予算: <span id="today-budget">1000</span>円</p>
+        <p>💸 今日使った金額: <input type="number" id="spent" value="0"> 円</p>
+        <button onclick="submitSpent()">記録する</button>
+        <button onclick="undoLast()">直前の記録を取り消す</button>
+        <p>📊 今週の残り予算: <span id="weekly-budget">7000</span>円</p>
+        <p class="message-area">🧸応援メッセージ: <span id="message"></span></p>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
